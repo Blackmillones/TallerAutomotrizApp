@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TallerAutomotrizApp.Views.LoginPage"
+             Title="LoginPage"
+             BackgroundColor="{StaticResource AppBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="28" Spacing="6" VerticalOptions="Center">
+
+            <Label Text="🔧"
+                   FontSize="60"
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,8" />
+
+            <Label Text="Taller Automotriz"
+                   Style="{StaticResource TituloStyle}"
+                   HorizontalOptions="Center" />
+
+            <Label Text="Ingresa tus credenciales para continuar"
+                   Style="{StaticResource SubtituloStyle}"
+                   HorizontalOptions="Center"
+                   Margin="0,0,0,20" />
+
+            <Label Text="USUARIO" Style="{StaticResource EtiquetaStyle}" />
+            <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
+                <Entry x:Name="TxtUsuario"
+                       Placeholder="usuario@taller.com"
+                       Keyboard="Email"
+                       Style="{StaticResource CampoStyle}" />
+            </Border>
+
+            <Label Text="CONTRASEÑA" Style="{StaticResource EtiquetaStyle}" />
+            <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
+                <Entry x:Name="TxtClave"
+                       Placeholder="••••••••"
+                       IsPassword="True"
+                       Style="{StaticResource CampoStyle}" />
+            </Border>
+
+            <Button Text="ENTRAR"
+                    Style="{StaticResource BotonPrimarioStyle}"
+                    Margin="0,24,0,0"
+                    Clicked="OnEntrarClicked" />
+
+            <Label Text="¿Olvidaste tu contraseña?"
+                   Style="{StaticResource SubtituloStyle}"
+                   HorizontalOptions="Center"
+                   Margin="0,16,0,0" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TallerAutomotrizApp.Views.ListadoPage"
+             Title="Vehículos"
+             BackgroundColor="{StaticResource AppBackground}">
+
+    <Grid RowDefinitions="Auto,*" Padding="20">
+
+        <HorizontalStackLayout Grid.Row="0" Spacing="12" Margin="0,0,0,16">
+            <Label Text="Vehículos en taller"
+                   Style="{StaticResource TituloStyle}"
+                   FontSize="22"
+                   VerticalOptions="Center"
+                   HorizontalOptions="FillAndExpand" />
+            <Button Text="+ Nuevo"
+                    Style="{StaticResource BotonPrimarioStyle}"
+                    WidthRequest="110"
+                    Clicked="OnNuevoClicked" />
+        </HorizontalStackLayout>
+
+        <CollectionView Grid.Row="1" x:Name="ListaVehiculos">
+            <CollectionView.ItemsLayout>
+                <LinearItemsLayout Orientation="Vertical" ItemSpacing="10" />
+            </CollectionView.ItemsLayout>
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Border Style="{StaticResource TarjetaStyle}">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <VerticalStackLayout Grid.Column="0" Spacing="2">
+                                <Label Text="{Binding Placa}" FontSize="17"
+                                       FontAttributes="Bold"
+                                       TextColor="{StaticResource AppText}" />
+                                <Label Text="{Binding MarcaModelo}"
+                                       Style="{StaticResource SubtituloStyle}" />
+                                <Label Text="{Binding Cliente}"
+                                       Style="{StaticResource SubtituloStyle}" />
+                            </VerticalStackLayout>
+
+                            <Label Grid.Column="1"
+                                   Text="{Binding Estado}"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   TextColor="{StaticResource AppPrimary}"
+                                   VerticalOptions="Center" />
+                        </Grid>
+                    </Border>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+    </Grid>
+</ContentPage>

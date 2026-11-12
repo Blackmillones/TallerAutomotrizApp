@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="TallerAutomotrizApp.Views.PrincipalPage"
+             Title="Inicio"
+             BackgroundColor="{StaticResource AppBackground}">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="24" Spacing="16">
+
+            <Label Text="Bienvenido" Style="{StaticResource TituloStyle}" />
+            <Label Text="Selecciona una opción del menú"
+                   Style="{StaticResource SubtituloStyle}" />
+
+            <Border Style="{StaticResource TarjetaStyle}" Margin="0,12,0,0">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Vehículos en taller" FontSize="17" FontAttributes="Bold"
+                           TextColor="{StaticResource AppText}" />
+                    <Label Text="Consulta los vehículos registrados"
+                           Style="{StaticResource SubtituloStyle}" />
+                    <Button Text="Ver listado"
+                            Style="{StaticResource BotonPrimarioStyle}"
+                            Margin="0,12,0,0"
+                            Clicked="OnListadoClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Border Style="{StaticResource TarjetaStyle}">
+                <VerticalStackLayout Spacing="4">
+                    <Label Text="Nuevo vehículo" FontSize="17" FontAttributes="Bold"
+                           TextColor="{StaticResource AppText}" />
+                    <Label Text="Registra un vehículo nuevo en el taller"
+                           Style="{StaticResource SubtituloStyle}" />
+                    <Button Text="Abrir formulario"
+                            Style="{StaticResource BotonSecundarioStyle}"
+                            Margin="0,12,0,0"
+                            Clicked="OnFormularioClicked" />
+                </VerticalStackLayout>
+            </Border>
+
+            <Button Text="Cerrar sesión"
+                    Style="{StaticResource BotonSecundarioStyle}"
+                    Margin="0,24,0,0"
+                    Clicked="OnSalirClicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+    
