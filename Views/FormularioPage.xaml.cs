@@ -1,4 +1,4 @@
-﻿using TallerAutomotrizApp.Models;
+﻿﻿using TallerAutomotrizApp.Models;
 using TallerAutomotrizApp.Services;
 
 namespace TallerAutomotrizApp.Views;
@@ -38,7 +38,7 @@ public partial class FormularioPage : ContentPage
 
         await VehiculoDatabase.Instance.GuardarAsync(vehiculo);
 
-        await DisplayAlert("Guardado", "El vehÃ­culo se registrÃ³ correctamente.", "OK");
+        await DisplayAlert("Guardado", "El vehículo se registró correctamente.", "OK");
         await Shell.Current.GoToAsync("..");
     }
 

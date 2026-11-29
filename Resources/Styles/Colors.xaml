@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="UTF-8" ?>
+﻿﻿<?xml version="1.0" encoding="UTF-8" ?>
 <ResourceDictionary 
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
@@ -42,12 +42,19 @@
     <SolidColorBrush x:Key="Gray900Brush" Color="{StaticResource Gray900}"/>
     <SolidColorBrush x:Key="Gray950Brush" Color="{StaticResource Gray950}"/>
 
-    <!-- Colores del Taller Automotriz -->
-    <Color x:Key="AppPrimary">#2563EB</Color>
-    <Color x:Key="AppPrimaryDark">#1E40AF</Color>
+    <!-- Colores del Taller Automotriz: paleta "panel de instrumentos" -->
+    <!-- Carbon: casi-negro grafito, para texto y barras oscuras -->
+    <Color x:Key="AppText">#1B1F24</Color>
+    <!-- Ignition Amber: acento principal, color de aviso/herramienta -->
+    <Color x:Key="AppPrimary">#F2A33D</Color>
+    <Color x:Key="AppPrimaryDark">#D9881F</Color>
+    <!-- Steel Mist: fondo gris-acero frío, no el típico azul SaaS -->
+    <Color x:Key="AppBackground">#E7E9EC</Color>
     <Color x:Key="AppSurface">#FFFFFF</Color>
-    <Color x:Key="AppBackground">#F1F5F9</Color>
-    <Color x:Key="AppText">#0F172A</Color>
-    <Color x:Key="AppMuted">#64748B</Color>
+    <!-- Slate Smoke: texto secundario -->
+    <Color x:Key="AppMuted">#5B6472</Color>
+    <!-- Estados del taller -->
+    <Color x:Key="AppSuccess">#3C7A52</Color>
+    <Color x:Key="AppDanger">#B6432B</Color>
 </ResourceDictionary>
     
