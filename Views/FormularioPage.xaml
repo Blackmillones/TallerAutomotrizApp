@@ -1,65 +1,65 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="TallerAutomotrizApp.Views.FormularioPage"
-             Title="Nuevo vehículo"
+             Title="Nuevo vehÃ­culo"
              BackgroundColor="{StaticResource AppBackground}">
 
     <ScrollView>
         <VerticalStackLayout Padding="24" Spacing="4">
 
-            <Label Text="Datos del vehículo" Style="{StaticResource TituloStyle}" FontSize="22" />
-            <Label Text="Completa la información para registrarlo"
+            <Label Text="Datos del vehÃ­culo" Style="{StaticResource TituloStyle}" FontSize="22" />
+            <Label Text="Completa la informaciÃ³n para registrarlo"
                    Style="{StaticResource SubtituloStyle}" Margin="0,0,0,12" />
 
             <Label Text="PLACA" Style="{StaticResource EtiquetaStyle}" />
             <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
-                <Entry Placeholder="Ej. A123456" Style="{StaticResource CampoStyle}" />
+                <Entry x:Name="EntryPlaca" Placeholder="Ej. A123456" Style="{StaticResource CampoStyle}" />
             </Border>
 
             <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
                 <VerticalStackLayout Grid.Column="0">
                     <Label Text="MARCA" Style="{StaticResource EtiquetaStyle}" />
                     <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
-                        <Entry Placeholder="Toyota" Style="{StaticResource CampoStyle}" />
+                        <Entry x:Name="EntryMarca" Placeholder="Toyota" Style="{StaticResource CampoStyle}" />
                     </Border>
                 </VerticalStackLayout>
                 <VerticalStackLayout Grid.Column="1">
                     <Label Text="MODELO" Style="{StaticResource EtiquetaStyle}" />
                     <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
-                        <Entry Placeholder="Corolla" Style="{StaticResource CampoStyle}" />
+                        <Entry x:Name="EntryModelo" Placeholder="Corolla" Style="{StaticResource CampoStyle}" />
                     </Border>
                 </VerticalStackLayout>
             </Grid>
 
             <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
                 <VerticalStackLayout Grid.Column="0">
-                    <Label Text="AÑO" Style="{StaticResource EtiquetaStyle}" />
+                    <Label Text="AÃ‘O" Style="{StaticResource EtiquetaStyle}" />
                     <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
-                        <Entry Placeholder="2020" Keyboard="Numeric" Style="{StaticResource CampoStyle}" />
+                        <Entry x:Name="EntryAnio" Placeholder="2020" Keyboard="Numeric" Style="{StaticResource CampoStyle}" />
                     </Border>
                 </VerticalStackLayout>
                 <VerticalStackLayout Grid.Column="1">
                     <Label Text="COLOR" Style="{StaticResource EtiquetaStyle}" />
                     <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
-                        <Entry Placeholder="Blanco" Style="{StaticResource CampoStyle}" />
+                        <Entry x:Name="EntryColor" Placeholder="Blanco" Style="{StaticResource CampoStyle}" />
                     </Border>
                 </VerticalStackLayout>
             </Grid>
 
             <Label Text="CLIENTE (PROPIETARIO)" Style="{StaticResource EtiquetaStyle}" />
             <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
-                <Entry Placeholder="Nombre completo" Style="{StaticResource CampoStyle}" />
+                <Entry x:Name="EntryCliente" Placeholder="Nombre completo" Style="{StaticResource CampoStyle}" />
             </Border>
 
-            <Label Text="TELÉFONO" Style="{StaticResource EtiquetaStyle}" />
+            <Label Text="TELÃ‰FONO" Style="{StaticResource EtiquetaStyle}" />
             <Border Style="{StaticResource TarjetaStyle}" Padding="8,0">
-                <Entry Placeholder="809-000-0000" Keyboard="Telephone" Style="{StaticResource CampoStyle}" />
+                <Entry x:Name="EntryTelefono" Placeholder="809-000-0000" Keyboard="Telephone" Style="{StaticResource CampoStyle}" />
             </Border>
 
             <Label Text="ESTADO" Style="{StaticResource EtiquetaStyle}" />
             <Border Style="{StaticResource TarjetaStyle}" Padding="4,0">
-                <Picker Title="Selecciona el estado" TextColor="{StaticResource AppText}">
+                <Picker x:Name="PickerEstado" Title="Selecciona el estado" TextColor="{StaticResource AppText}">
                     <Picker.Items>
                         <x:String>En taller</x:String>
                         <x:String>Listo</x:String>
