@@ -1,9 +1,14 @@
-<?xml version="1.0" encoding="utf-8" ?>
+﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:conv="clr-namespace:TallerAutomotrizApp.Converters"
              x:Class="TallerAutomotrizApp.Views.ListadoPage"
              Title="Vehículos"
              BackgroundColor="{StaticResource AppBackground}">
+
+    <ContentPage.Resources>
+        <conv:EstadoColorConverter x:Key="EstadoColorConverter" />
+    </ContentPage.Resources>
 
     <Grid RowDefinitions="Auto,*" Padding="20">
 
@@ -26,23 +31,32 @@
             <CollectionView.ItemTemplate>
                 <DataTemplate>
                     <Border Style="{StaticResource TarjetaStyle}">
-                        <Grid ColumnDefinitions="*,Auto">
-                            <VerticalStackLayout Grid.Column="0" Spacing="2">
-                                <Label Text="{Binding Placa}" FontSize="17"
+                        <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="14">
+
+                            <Border Grid.Column="0" Style="{StaticResource PlacaBadgeStyle}"
+                                    VerticalOptions="Center">
+                                <Label Text="{Binding Placa}" Style="{StaticResource PlacaTextStyle}" />
+                            </Border>
+
+                            <VerticalStackLayout Grid.Column="1" Spacing="2" VerticalOptions="Center">
+                                <Label Text="{Binding MarcaModelo}"
                                        FontAttributes="Bold"
                                        TextColor="{StaticResource AppText}" />
-                                <Label Text="{Binding MarcaModelo}"
-                                       Style="{StaticResource SubtituloStyle}" />
                                 <Label Text="{Binding Cliente}"
                                        Style="{StaticResource SubtituloStyle}" />
                             </VerticalStackLayout>
 
-                            <Label Grid.Column="1"
-                                   Text="{Binding Estado}"
-                                   FontSize="12"
-                                   FontAttributes="Bold"
-                                   TextColor="{StaticResource AppPrimary}"
-                                   VerticalOptions="Center" />
+                            <Border Grid.Column="2" VerticalOptions="Center"
+                                    Padding="10,5" StrokeThickness="0"
+                                    BackgroundColor="{Binding Estado, Converter={StaticResource EstadoColorConverter}, ConverterParameter=Bg}">
+                                <Border.StrokeShape>
+                                    <RoundRectangle CornerRadius="20" />
+                                </Border.StrokeShape>
+                                <Label Text="{Binding Estado}"
+                                       FontSize="11"
+                                       FontAttributes="Bold"
+                                       TextColor="{Binding Estado, Converter={StaticResource EstadoColorConverter}, ConverterParameter=Text}" />
+                            </Border>
                         </Grid>
                     </Border>
                 </DataTemplate>

@@ -1,4 +1,4 @@
-﻿namespace TallerAutomotrizApp.Views;
+﻿﻿namespace TallerAutomotrizApp.Views;
 
 public partial class LoginPage : ContentPage
 {
@@ -18,7 +18,7 @@ public partial class LoginPage : ContentPage
 
         if (string.IsNullOrWhiteSpace(usuario) || string.IsNullOrWhiteSpace(clave))
         {
-            await DisplayAlert("Datos requeridos", "Ingresa tu usuario y contraseÃ±a.", "Entendido");
+            await DisplayAlert("Datos requeridos", "Ingresa tu usuario y contraseña.", "Entendido");
             return;
         }
 
@@ -28,7 +28,7 @@ public partial class LoginPage : ContentPage
         }
         else
         {
-            await DisplayAlert("Credenciales incorrectas", "El usuario o la contraseÃ±a no son vÃ¡lidos.", "Reintentar");
+            await DisplayAlert("Credenciales incorrectas", "El usuario o la contraseña no son válidos.", "Reintentar");
         }
     }
 }
