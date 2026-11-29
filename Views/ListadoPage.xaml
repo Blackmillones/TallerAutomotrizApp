@@ -48,10 +48,8 @@
 
                             <Border Grid.Column="2" VerticalOptions="Center"
                                     Padding="10,5" StrokeThickness="0"
+                                    StrokeShape="RoundRectangle 20"
                                     BackgroundColor="{Binding Estado, Converter={StaticResource EstadoColorConverter}, ConverterParameter=Bg}">
-                                <Border.StrokeShape>
-                                    <RoundRectangle CornerRadius="20" />
-                                </Border.StrokeShape>
                                 <Label Text="{Binding Estado}"
                                        FontSize="11"
                                        FontAttributes="Bold"
